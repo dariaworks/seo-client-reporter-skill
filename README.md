@@ -15,13 +15,13 @@ Say things like: *"do the monthly SEO report for Acme"*, *"SEO client report"*, 
 
 ### Claude Code
 ```bash
-/plugin marketplace add dashaworks/seo-client-reporter-skill
+/plugin marketplace add dariaworks/seo-client-reporter-skill
 /plugin install seo-client-reporter-skill@seo-client-reporter-skill
 ```
 
 ### skills CLI ([skills.sh](https://www.skills.sh))
 ```bash
-npx skills add https://github.com/dashaworks/seo-client-reporter-skill/tree/main/skills
+npx skills add https://github.com/dariaworks/seo-client-reporter-skill/tree/main/skills
 ```
 
 ## Why a live page beats a PDF for SEO reports
